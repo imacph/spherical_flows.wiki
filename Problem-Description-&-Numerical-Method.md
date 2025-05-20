@@ -39,10 +39,10 @@ $$\int_0^{2\pi} \int_0^\pi Y_\ell^m(\theta,\varphi) Y_{\ell'}^{m'}(\theta,\varph
 
 By taking the operations $\hat{e}_r \cdot \nabla \times$ and $\hat{e}_r \cdot \nabla \times (\nabla \times)$ on the non-dimensionalized momentum equation, then making use of the orthogonality of the spherical harmonics we obtain coupled ODEs for each distinct pair $(\ell,m)$.
 
-\begin{align}
+
 A_\ell^m Z_\ell^m = C_\ell^m W_{\ell-1}^m + D_\ell^m W_{\ell+1}^m
 A_\ell^m B_\ell^m W_\ell^m = C_\ell^m Z_{\ell-1}^m + D_\ell^m Z_{\ell+1}^m
-\end{align}
+
 Where $A_\ell^m$, $B_\ell^m$, $C_\ell^m$, $D_\ell^m$ are operators defined by
 
 $$A_\ell^m = i(\ell(\ell+1)\lambda - 2m) + \ell(\ell+1) E B_\ell^m$$
@@ -50,4 +50,4 @@ $$B_\ell^m = \frac{\ell(\ell+1)}{r^2} - \frac{d^2}{dr^2}$$
 $$C_\ell^m = 2(\ell-1)(\ell+1) \sqrt{\frac{(\ell-m)(\ell+m)}{(2\ell-1)(2\ell+1)}} \left(\frac{d}{dr} - \frac{\ell}{r}\right)$$
 $$D_\ell^m = 2\ell(\ell+2) \sqrt{\frac{(\ell+1-m)(\ell+1+m)}{(2\ell+1)(2\ell+3)}}\left(\frac{d}{dr} + \frac{\ell+1}{r}\right)$$
 
-Because of the form of the coupling between coefficient functions in the equations of motion, the system decouples across spherical harmonic orders, meaning that each azimuthal symmetry order can be considered independently.  The coupling across spherical harmonic degree occurs in a nearest neighbor fashion, for example $Z_\ell^m$ couples only to $W_{\ell-1}^m$ and $W_{\ell+1}^m$, which suggests a further separation of the system into the sets of coefficients with odd degree toroidal coefficients and even degree poloidal coefficients and vis versa.   These sets of coefficients correspond to solutions that exhibit either odd or even symmetry about the equator.  For more details see [this page detailing the symmetry classes].(https://github.com/imacph/spherical_flows/wiki/Separation-of-potential-coefficient-function-symmetry-classes)
+Because of the form of the coupling between coefficient functions in the equations of motion, the system decouples across spherical harmonic orders, meaning that each azimuthal symmetry order can be considered independently.  The coupling across spherical harmonic degree occurs in a nearest neighbor fashion, for example $Z_\ell^m$ couples only to $W_{\ell-1}^m$ and $W_{\ell+1}^m$, which suggests a further separation of the system into the sets of coefficients with odd degree toroidal coefficients and even degree poloidal coefficients and vis versa.   These sets of coefficients correspond to solutions that exhibit either odd or even symmetry about the equator.  For more details see [this page detailing the symmetry classes](https://github.com/imacph/spherical_flows/wiki/Separation-of-potential-coefficient-function-symmetry-classes).
