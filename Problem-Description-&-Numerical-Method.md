@@ -39,9 +39,10 @@ $$\int_0^{2\pi} \int_0^\pi Y_\ell^m(\theta,\varphi) Y_{\ell'}^{m'}(\theta,\varph
 
 By taking the operations $\hat{e}_r \cdot \nabla \times$ and $\hat{e}_r \cdot \nabla \times (\nabla \times)$ on the non-dimensionalized momentum equation, then making use of the orthogonality of the spherical harmonics we obtain coupled ODEs for each distinct pair $(\ell,m)$.
 
-$$A_\ell^m Z_\ell^m = C_\ell^m W_{\ell-1}^m + D_\ell^m W_{\ell+1}^m$$
-$$A_\ell^m B_\ell^m W_\ell^m = C_\ell^m Z_{\ell-1}^m + D_\ell^m Z_{\ell+1}^m$$
-
+\begin{align}
+A_\ell^m Z_\ell^m = C_\ell^m W_{\ell-1}^m + D_\ell^m W_{\ell+1}^m
+A_\ell^m B_\ell^m W_\ell^m = C_\ell^m Z_{\ell-1}^m + D_\ell^m Z_{\ell+1}^m
+\end{align}
 Where $A_\ell^m$, $B_\ell^m$, $C_\ell^m$, $D_\ell^m$ are operators defined by
 
 $$A_\ell^m = i(\ell(\ell+1)\lambda - 2m) + \ell(\ell+1) E B_\ell^m$$
