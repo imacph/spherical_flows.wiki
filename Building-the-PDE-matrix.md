@@ -1,1 +1,1 @@
-placeholder text
+The PDE hydrodynamics problem is ultimately represented with a $\ell_{\text{max}} \times \ell_{\text{max}}$ block matrix comprised of n_rad_max $\times$ n_rad_max sub-matrices, each corresponding to the radial discretization of the equations for a single potential function coefficient. 
