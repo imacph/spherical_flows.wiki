@@ -25,4 +25,4 @@ W_1^m \\ Z_2^m \\ W_3^m \\ \dots
 \end{bmatrix}^T=\text{R.H.S.}
 $$
 
-The two sets of coefficients represent symmetry classes about the equatorial plane.  For example with the axisymmetric field $m = 0$, the set of coefficients $[Z_1^0,W_2^0,Z_3^0,\dots]$ is the equatorially symmetric part of the field, while $[W_1^0,Z_2^0,W_3^0,\dots]$ is the equatorially anti-symmetric part.  One must note that the parity of the spherical harmonic degrees depends on the parity of the spherical harmonic order $m$, so the reverse is true when $m = 1$. 
+The two sets of coefficients represent symmetry classes about the equatorial plane.  For example with the axisymmetric field $m = 0$, the set of coefficients $[Z_1^0,W_2^0,Z_3^0,\dots]$ is the equatorially symmetric part of the field, while $[W_1^0,Z_2^0,W_3^0,\dots]$ is the equatorially anti-symmetric part.  One must note that the parity of the spherical harmonic degrees in each symmetry class depends on the parity of the spherical harmonic order $m$, so the reverse is true when $m = 1$. 
