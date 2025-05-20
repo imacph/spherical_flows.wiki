@@ -41,7 +41,7 @@ By taking the operations $\hat{e}_r \cdot \nabla \times$ and $\hat{e}_r \cdot \n
 
 
 $$A_\ell^m Z_\ell^m = C_\ell^m W_{\ell-1}^m + D_\ell^m W_{\ell+1}^m$$
-$$A_\ell^m B_\ell^m W_\ell^m = C_\ell^m Z_{\ell-1}^m + D_\ell^m Z_{\ell+1}^m\tag{1}$$
+$$A_\ell^m B_\ell^m W_\ell^m = C_\ell^m Z_{\ell-1}^m + D_\ell^m Z_{\ell+1}^m$$
 
 Where $A_\ell^m$, $B_\ell^m$, $C_\ell^m$, $D_\ell^m$ are operators defined by
 
