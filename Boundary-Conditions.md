@@ -18,3 +18,9 @@ value = desired boundary value
 
 Multiple Dirichlet boundary conditions can be set by passing multiple lists in the bc_list corresponding possibly to different potential coefficients at different end points and spherical harmonic degrees. 
 
+```python
+odd_flag in ['tor','pol']
+```
+
+Selects which potential field is represented in odd spherical harmonic degrees, the other will be represented in even spherical harmonic degrees 
+
