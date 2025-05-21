@@ -43,6 +43,8 @@ odd_flag in ['tor','pol']
 Selects which potential field is represented in odd spherical harmonic degrees, the other will be represented in even spherical harmonic degrees ([symmetry classes of coefficient functions](https://github.com/imacph/spherical_flows/wiki/Symmetry-classes-of-the-coefficient-functions)).
 
 
+***
+
 ```python
 Matrix_builder.gen_block_row(field,l,for_freq,ek)
 ```
@@ -53,3 +55,13 @@ l = spherical harmonic degree of block matrix row
 for_freq = oscillation frequency of solution
 ek = Ekman number
 ```
+
+***
+
+```python
+Matrix_builder.gen_deriv_mats()
+```
+Generates the discretized representations of the radial derivatives.  The argument `radial_method` that is passed to the `Matrix_builder` on instantiation controls which type of discretization is used in this method.  
+
+
+## Radial Discretization
