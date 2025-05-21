@@ -13,7 +13,7 @@ l_max = truncation spherical harmonic degree
 
 Class to build right hand side (rhs) vectors from lists specifying boundary conditions for the values of the potential coefficient functions $Z_\ell^m$ and $W_\ell^m$ as well as $\dfrac{dW_\ell^m}{dr}$ at either end of the radial domain [r_start,r_end]. 
 
-## Key Method
+## gen_rhs method
 
 
 ```python
