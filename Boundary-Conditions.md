@@ -20,6 +20,8 @@ Class to build right hand side (rhs) vectors from lists specifying boundary cond
 Boundary_rhs_builder.gen_rhs(self,bc_list,odd_flag)
 ```
 
+This method generates the right-hand side vector from boundary condition lists. Multiple Dirichlet boundary conditions can be set by passing multiple lists in the bc_list, possibly corresponding to different potential coefficients at different end points and spherical harmonic degrees. 
+
 ```python
 bc_list = [[field, point, degree, value], [field, point, degree, value], ...]
 
@@ -28,8 +30,6 @@ point in ['t','b']; 't' = top (r_end), 'b' = bottom (r_start)
 degree = integer spherical harmonic degree
 value = desired boundary value
 ```
-
-Multiple Dirichlet boundary conditions can be set by passing multiple lists in the bc_list corresponding possibly to different potential coefficients at different end points and spherical harmonic degrees. 
 
 ```python
 odd_flag in ['tor','pol']
