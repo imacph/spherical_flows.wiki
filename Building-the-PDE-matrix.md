@@ -27,7 +27,7 @@ radial_grid = specify a custom radial grid (default is Chebyshev collocation poi
 ```
 Class to construct the block matrix representation of the PDE. 
 
-## methods
+## PDE matrix generation methods
 
 ```python
 Matrix_builder.gen_PDE_matrix(odd_flag,for_freq,ek)
@@ -56,12 +56,11 @@ for_freq = oscillation frequency of solution
 ek = Ekman number
 ```
 
-***
+## radial discretization methods
+
 
 ```python
 Matrix_builder.gen_deriv_mats()
 ```
 Generates the discretized representations of the radial derivatives.  The argument `radial_method` that is passed to the `Matrix_builder` on instantiation controls which type of discretization is used in this method.  
 
-
-## Radial Discretization
