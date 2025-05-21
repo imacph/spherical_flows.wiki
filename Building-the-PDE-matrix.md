@@ -42,3 +42,14 @@ odd_flag in ['tor','pol']
 ```
 Selects which potential field is represented in odd spherical harmonic degrees, the other will be represented in even spherical harmonic degrees ([symmetry classes of coefficient functions](https://github.com/imacph/spherical_flows/wiki/Symmetry-classes-of-the-coefficient-functions)).
 
+
+```python
+Matrix_builder.gen_block_row(field,l,for_freq,ek)
+```
+Generates the three block matrices for a given row (degree l), due to the structure of the system of equations, the overall matrix has a [block-tridiagonal structure](https://github.com/imacph/spherical_flows/wiki/Symmetry-classes-of-the-coefficient-functions).
+```
+field in ['toroidal','poloidal'] = coefficient type corresponding to the diagonal block matrix of the row
+l = spherical harmonic degree of block matrix row
+for_freq = oscillation frequency of solution
+ek = Ekman number
+```
