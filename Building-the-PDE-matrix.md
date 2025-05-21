@@ -70,4 +70,30 @@ If `radial_method == 'chebyshev'` then a pseudospectral Chebyshev polynomial exp
 
 $$Z_\ell^m(r) = \sum_{n=0}^N (Z_\ell^m)_n T_n(x(r))$$
 
-where $T_n(x) = \cos(n\cos^{-1}(x))$ is a [Chebyshev polynomial](https://en.wikipedia.org/wiki/Chebyshev_polynomials) of order $N$
+where $T_n(x) = \cos(n\cos^{-1}(x))$ is a [Chebyshev polynomial](https://en.wikipedia.org/wiki/Chebyshev_polynomials) of degree $n$.  The polynomials are evaluated at the collocation points
+
+$$x_k = \cos(k\pi/N)$$
+
+where $k =0,1,\dots,N$ which lie in the domain $[-1,1]$, they are then mapped to the spherical shell domain $[r_\text{start},r_\text{end}]$ as follows
+
+$$r_k = x_k \frac{r_\text{end}-r_\text{start}}{2}+\frac{r_\text{end}+r_\text{start}}{2}$$
+
+The pseudospectral method solves for the Chebyshev polynomial coefficients by enforcing the discretized equations at each of the N+1 grid points, thus forming an exactly determined linear system for the coefficients.  Thus, the basic matrices required for the block matrices for this method have the form
+
+$$\begin{bmatrix}
+T_0(x_0) & T_1(x_0) & \dots & T_N(x_0)\\
+T_0(x_1) & T_1(x_1) & \dots & T_N(x_1)\\
+\vdots & \vdots & \ddots & \vdots \\
+T_0(x_N) & T_1(x_N) & \dots & T_N(x_N)
+\end{bmatrix}
+\begin{bmatrix}
+Z_0 & Z_1 & \dots & Z_N
+\end{bmatrix}^T
+$$
+
+And similar for the derivatives, but evaluating $T_k'(x_k)$ and such. 
+
+
+### Finite Difference
+
+If `radial_method == 'finite_difference'` then a second-order finite difference scheme is used for the radial discretization.  In this case, the unknowns are the coefficient function values at each grid point. 
