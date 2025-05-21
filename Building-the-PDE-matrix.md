@@ -96,4 +96,4 @@ And similar for the derivatives, but evaluating $T_k'(x_k)$ and such.
 
 ### Finite Difference
 
-If `radial_method == 'finite_difference'` then a second-order finite difference scheme is used for the radial discretization.  In this case, the unknowns are the coefficient function values at each grid point. 
+If `radial_method == 'finite_difference'` then a second-order finite difference scheme is used for the radial discretization.  In this case, the unknowns are the coefficient function values at each grid point.  [Approximate differentiation formulae](https://en.wikipedia.org/wiki/Finite_difference_method) are obtained using Taylor series.
