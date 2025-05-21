@@ -36,7 +36,8 @@ Matrix_builder.gen_PDE_matrix(odd_flag,for_freq,ek)
 ```
 for_freq = solution oscillation frequency
 ek = Ekman number
-
+```
+```
 odd_flag in ['tor','pol']
 ```
 Selects which potential field is represented in odd spherical harmonic degrees, the other will be represented in even spherical harmonic degrees ([symmetry classes of coefficient functions](https://github.com/imacph/spherical_flows/wiki/Symmetry-classes-of-the-coefficient-functions)).
