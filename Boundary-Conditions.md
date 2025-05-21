@@ -17,7 +17,7 @@ Class to build right hand side (rhs) vectors from lists specifying boundary cond
 
 
 ```python
-def gen_rhs(self,bc_list,odd_flag)
+Boundary_rhs_builder.gen_rhs(self,bc_list,odd_flag)
 ```
 
 ```python
