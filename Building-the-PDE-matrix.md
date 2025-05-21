@@ -7,7 +7,6 @@ class Matrix_builder(self,n_rad_max,rad_ratio,m,l_max,
                     radial_method="chebyshev",radial_grid=None)
 ```
 
-Class to construct the block matrix representation of the PDE. 
 
 ```
 n_rad_max = resolution of radial discretization (number of gridpoints or polynomial truncation order)
@@ -27,3 +26,4 @@ stress_free_cmb (default False) = stress boundary conditions instead of Dirichle
 radial_method = "chebyshev" Chebyshev pseudospectral method or "finite_difference" second order finite difference scheme
 radial_grid = specify a custom radial grid (default is Chebyshev collocation points) [not yet implemented in code]
 ```
+Class to construct the block matrix representation of the PDE. 
