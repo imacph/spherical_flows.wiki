@@ -20,7 +20,7 @@ Calculates and stores the LU decomposition of the PDE matrix.
 ```python
 PDE_matrix_frame.solve_sys(rhs)
 ```
-Performs the Gaussian Elimination to obtain a solution to the linear system for a given right-hand side (rhs) vector.
+Performs the Gaussian Elimination to obtain a solution to the linear system for a given right-hand side (rhs) vector.  The solution is stored in a new instance of the class PDE_solution
 ```
 rhs = vector representing the boundary conditions from Boundary_rhs_builder
 ```
