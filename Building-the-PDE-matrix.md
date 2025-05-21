@@ -15,7 +15,7 @@ m = spherical harmonic order of the system
 l_max = truncation spherical harmonic degree
 
 radial_method = "chebyshev" Chebyshev pseudospectral method 
-or "finite_difference" second order finite difference scheme
+                  or "finite_difference" second order finite difference scheme
 
 [not yet implemented in code]
 
