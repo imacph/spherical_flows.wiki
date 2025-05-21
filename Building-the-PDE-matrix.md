@@ -32,7 +32,7 @@ Class to construct the block matrix representation of the PDE.
 ```python
 Matrix_builder.gen_PDE_matrix(odd_flag,for_freq,ek)
 ```
-
+Builds the block matrix representation of the PDE. 
 ```
 for_freq = solution oscillation frequency
 ek = Ekman number
