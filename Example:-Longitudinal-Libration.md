@@ -1,4 +1,7 @@
-This script demonstrates obtaining and plotting solutions for the linear response to longitudinal libration forcing at the outer sphere, which is toroidal degree 1 order 0. 
+This script demonstrates obtaining and plotting solutions for the linear response to longitudinal libration forcing at the outer sphere, which is toroidal degree 1 order 0.  The resulting plot of the velocity field is shown here:
+
+<img src=https://github.com/user-attachments/assets/07237a60-3f5e-4240-93d8-e56d680f1bcf width="300" height="572">
+
 
 ```python
 import numpy as np
@@ -149,6 +152,4 @@ ax.axis('off')
 
 plt.show()
 ```
-![d0934830-fd2b-421b-ac7c-b0ab4fffdf44](https://github.com/user-attachments/assets/07237a60-3f5e-4240-93d8-e56d680f1bcf)
 
-![d0934830-fd2b-421b-ac7c-b0ab4fffdf44]<img src=https://github.com/user-attachments/assets/07237a60-3f5e-4240-93d8-e56d680f1bcf width="200" height="100">
