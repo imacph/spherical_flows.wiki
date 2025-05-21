@@ -150,3 +150,5 @@ ax.axis('off')
 plt.show()
 ```
 ![d0934830-fd2b-421b-ac7c-b0ab4fffdf44](https://github.com/user-attachments/assets/07237a60-3f5e-4240-93d8-e56d680f1bcf)
+
+![d0934830-fd2b-421b-ac7c-b0ab4fffdf44]<img src=https://github.com/user-attachments/assets/07237a60-3f5e-4240-93d8-e56d680f1bcf width="200" height="100">
