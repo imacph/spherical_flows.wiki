@@ -64,3 +64,10 @@ Matrix_builder.gen_deriv_mats()
 ```
 Generates the discretized representations of the radial derivatives.  The argument `radial_method` that is passed to the `Matrix_builder` on instantiation controls which type of discretization is used in this method.  
 
+### Chebyshev Discretization
+
+If `radial_method == 'chebyshev'` then a pseudospectral Chebyshev polynomial expansion is used for the radial discretization.  The coefficient functions are represented as follows
+
+$$Z_\ell^m(r) = \sum_{n=0}^N (Z_\ell^m)_n T_n(x(r))$$
+
+where $T_n(x) = \cos(n\cos^{-1}(x))$ is a [Chebyshev polynomial](https://en.wikipedia.org/wiki/Chebyshev_polynomials) of order $N$
