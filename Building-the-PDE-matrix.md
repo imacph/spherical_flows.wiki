@@ -17,12 +17,11 @@ l_max = truncation spherical harmonic degree
 radial_method = "chebyshev" Chebyshev pseudospectral method or "finite_difference" second order finite difference scheme
 
 [not yet implemented in code]
+
 radial_endpoint_inclusive (default True) = radial grid includes the end points
  (will be necessary to exclude them for eigenvalue problems) 
-
 stress_free_icb (default False) = stress boundary conditions instead of Dirichlet at the inner sphere 
 stress_free_cmb (default False) = stress boundary conditions instead of Dirichlet at the outer sphere 
-
 radial_grid = specify a custom radial grid (default is Chebyshev collocation points) 
 ```
 Class to construct the block matrix representation of the PDE. 
